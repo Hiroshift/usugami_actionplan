@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>薄紙・厚物製本事業 営業アクションプラン｜営業会議資料</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* フォント設定 */
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+            background-color: #0a0a0a;
+            color: #e2e2e2;
+        }
+
+        /* 見出しのグラデーションテキスト */
+        .gradient-text {
+            background: linear-gradient(90deg, #4f46e5, #c026d3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+        }
+        
+        /* ガラス風モーフィズム */
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* スクロールアニメーションの基本設定 */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 背景のパーティクル */
+        #particles-js {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+        
+        /* ナビゲーションバーの追従と背景 */
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            transition: background-color 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 背景アニメーション用コンテナ -->
+    <div id="particles-js"></div>
+
+    <!-- ヘッダー -->
+    <header id="header" class="sticky-nav p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-wider">NAKAMACHI PRINTING</h1>
+            <nav class="hidden md:flex space-x-6 text-sm">
+                <a href="#strategy-overview" class="hover:text-indigo-400 transition-colors">戦略概要</a>
+                <a href="#vision" class="hover:text-indigo-400 transition-colors">なぜ今か</a>
+                <a href="#target" class="hover:text-indigo-400 transition-colors">ターゲット</a>
+                <a href="#strengths" class="hover:text-indigo-400 transition-colors">我々の強み</a>
+                <a href="#plan" class="hover:text-indigo-400 transition-colors">実行計画</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+        <!-- ヒーローセクション -->
+        <section class="min-h-screen flex items-center justify-center text-center overflow-hidden px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl md:text-6xl lg:text-7xl font-black mb-4 tracking-tighter reveal">
+                    薄紙・厚物製本事業<br class="md:hidden"><br>営業アクションプラン<br>                </h2>
+                <p class="text-lg md:text-2xl mb-2 font-bold gradient-text reveal" style="transition-delay: 0.2s;">
+                    営業会議発表資料
+                </p>
+                <p class="max-w-2xl mx-auto text-gray-400 mb-8 reveal" style="transition-delay: 0.4s;">
+                    縮小する商業印刷市場から、高付加価値なニッチ市場へ。
+                    私の営業活動を通じて新たな売上の柱を構築したいと考えています。
+                </p>
+                <a href="#strategy-overview" class="inline-block bg-indigo-600 text-white font-bold py-3 px-8 rounded-full hover:bg-indigo-500 transition-transform transform hover:scale-105 reveal" style="transition-delay: 0.6s;">
+                    戦略を見る
+                </a>
+            </div>
+        </section>
+
+        <!-- 戦略概要セクション -->
+        <section id="strategy-overview" class="py-20 sm:py-32 px-4 bg-gradient-to-br from-indigo-900/20 to-purple-900/20">
+            <div class="container mx-auto max-w-6xl">
+                <div class="text-center mb-16">
+                    <h3 class="text-sm font-bold uppercase text-indigo-400 tracking-widest reveal">ACTION PLAN OVERVIEW</h3>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 reveal">私のアクションプランのポイント</h2>
+                    <p class="text-xl text-gray-300 mt-4 reveal">新規営業開拓に向けた5つの核心戦略</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                    <!-- 戦略ポイント1 -->
+                    <div class="p-6 rounded-2xl glassmorphism reveal">
+                        <div class="flex items-center mb-4">
+                            <div class="w-8 h-8 bg-indigo-500 rounded-full flex items-center justify-center text-white font-bold text-sm mr-3">1</div>
+                            <h4 class="text-lg font-bold">営業の方針</h4>
+                        </div>
+                        <p class="text-gray-400 text-sm">縮小傾向にある商業印刷市場から、競合が少なく専門性が高い「残さざるを得ない印刷物」市場へ私の営業活動を集中</p>
+                    </div>
+
+                    <!-- 戦略ポイント2 -->
+                    <div class="p-6 rounded-2xl glassmorphism reveal" style="transition-delay: 0.1s;">
+                        <div class="flex items-center mb-4">
+                            <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold text-sm mr-3">2</div>
+                            <h4 class="text-lg font-bold">短期アプローチ</h4>
+                        </div>
+                        <p class="text-gray-400 text-sm">根本顧問の名刺ネットワークを最大活用し、<br>「大学・学会」「業界団体」「民間企業」への<br>信頼関係ベースの直接営業で早期に実績を積み上げ</p>
+                    </div>
+
+                    <!-- 戦略ポイント3 -->
+                    <div class="p-6 rounded-2xl glassmorphism reveal" style="transition-delay: 0.2s;">
+                        <div class="flex items-center mb-4">
+                            <div class="w-8 h-8 bg-pink-500 rounded-full flex items-center justify-center text-white font-bold text-sm mr-3">3</div>
+                            <h4 class="text-lg font-bold">将来展開</h4>
+                        </div>
+                        <p class="text-gray-400 text-sm">短期で得た実績を武器に、将来的には官公庁案件（入札）への参入も検討</p>
+                    </div>
+
+                    <!-- 戦略ポイント4 -->
+                    <div class="p-6 rounded-2xl glassmorphism reveal" style="transition-delay: 0.3s;">
+                        <div class="flex items-center mb-4">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white font-bold text-sm mr-3">4</div>
+                            <h4 class="text-lg font-bold">差別化要素</h4>
+                        </div>
+                        <p class="text-gray-400 text-sm">本町印刷様との連携による「薄紙製本の特殊技術」「圧倒的な納期」「コスト削減提案力」で価格競争を回避</p>
+                    </div>
+
+                    <!-- 戦略ポイント5 -->
+                    <div class="p-6 rounded-2xl glassmorphism reveal md:col-span-2 lg:col-span-2" style="transition-delay: 0.4s;">
+                        <div class="flex items-center mb-4">
+                            <div class="w-8 h-8 bg-yellow-500 rounded-full flex items-center justify-center text-white font-bold text-sm mr-3">5</div>
+                            <h4 class="text-lg font-bold">私の目標</h4>
+                        </div>
+                        <p class="text-gray-400 text-sm">「最初の1件」を半年以内に獲得し、成功事例として<span class="text-yellow-400 font-bold">年間売上3,000万円規模</span>への貢献を目指します</p>
+                    </div>
+                </div>
+
+                <!-- 協力会社情報 -->
+                <div class="text-center p-8 rounded-2xl glassmorphism reveal">
+                    <h4 class="text-xl font-bold mb-3">営業パートナー</h4>
+                    <p class="text-gray-300 mb-2"><span class="text-indigo-400 font-bold">協力会社：本町印刷株式会社様</span>との連携を活用した</p>
+                    <p class="text-gray-400">「特殊な薄い紙を使った、分厚い本の製作」という高付加価値市場での営業展開</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 1. なぜ今か？ -->
+        <section id="vision" class="py-20 sm:py-32 px-4">
+            <div class="container mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-sm font-bold uppercase text-indigo-400 tracking-widest reveal">WHY NOW?</h3>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 reveal">なぜ今、この分野に営業を集中するのか？</h2>
+                </div>
+
+                <!-- 市場状況の説明 -->
+                <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center mb-16">
+                    <div class="reveal">
+                        <div class="relative rounded-2xl shadow-2xl w-full bg-gradient-to-br from-gray-900 to-gray-800 p-8 min-h-[400px] flex flex-col justify-center">
+                            <!-- 市場変化のビジュアル表現 -->
+                            <div class="space-y-6">
+                                <!-- 商業印刷市場の縮小 -->
+                                <div class="text-center mb-8">
+                                    <h5 class="text-white font-bold text-lg mb-4">市場動向の変化</h5>
+                                </div>
+                                
+                                <!-- 下降トレンド：商業印刷 -->
+                                <div class="flex items-center justify-between bg-red-500/10 border border-red-500/30 rounded-lg p-4">
+                                    <div class="flex items-center">
+                                        <svg class="w-6 h-6 text-red-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 17h8m0 0V9m0 8l-8-8-4 4-6-6"></path></svg>
+                                        <span class="text-red-300 font-medium">商業印刷市場</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-20 h-2 bg-red-600/30 rounded">
+                                            <div class="w-1/3 h-full bg-red-500 rounded"></div>
+                                        </div>
+                                        <span class="text-red-300 text-sm">縮小</span>
+                                    </div>
+                                </div>
+
+                                <!-- 安定トレンド：薄紙製本 -->
+                                <div class="flex items-center justify-between bg-green-500/10 border border-green-500/30 rounded-lg p-4">
+                                    <div class="flex items-center">
+                                        <svg class="w-6 h-6 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 11l5-5m0 0l5 5m-5-5v12"></path></svg>
+                                        <span class="text-green-300 font-medium">薄紙製本市場</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-20 h-2 bg-green-600/30 rounded">
+                                            <div class="w-4/5 h-full bg-green-500 rounded"></div>
+                                        </div>
+                                        <span class="text-green-300 text-sm">安定</span>
+                                    </div>
+                                </div>
+
+                                <!-- 成長ポテンシャル：分冊統合 -->
+                                <div class="flex items-center justify-between bg-blue-500/10 border border-blue-500/30 rounded-lg p-4">
+                                    <div class="flex items-center">
+                                        <svg class="w-6 h-6 text-blue-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                                        <span class="text-blue-300 font-medium">分冊統合ニーズ</span>
+                                    </div>
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-20 h-2 bg-blue-600/30 rounded">
+                                            <div class="w-full h-full bg-blue-500 rounded"></div>
+                                        </div>
+                                        <span class="text-blue-300 text-sm">拡大</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 戦略的シフトの矢印 -->
+                            <div class="mt-8 text-center">
+                                <div class="inline-flex items-center bg-indigo-500/20 border border-indigo-500/30 rounded-full px-4 py-2">
+                                    <span class="text-indigo-300 text-sm font-medium mr-2">営業戦略のシフト</span>
+                                    <svg class="w-4 h-4 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 市場規模推移グラフ -->
+                        <div class="mt-8 p-6 rounded-2xl glassmorphism reveal">
+                            <h5 class="text-white font-bold text-center mb-6">市場トレンド概念図</h5>
+                            <div class="text-center mb-4">
+                                <span class="text-yellow-400 text-xs font-bold bg-yellow-500/20 px-2 py-1 rounded">※ イメージ図：実際の統計データではありません</span>
+                            </div>
+                            <div class="relative h-64 bg-gray-800/50 rounded-lg p-4">
+                                <!-- Y軸ラベル -->
+                                <div class="absolute left-0 top-0 h-full flex flex-col justify-between text-xs text-gray-400 pr-2">
+                                    <span>高</span>
+                                    <span></span>
+                                    <span>中</span>
+                                    <span></span>
+                                    <span>低</span>
+                                </div>
+                                
+                                <!-- グラフエリア -->
+                                <div class="ml-8 h-full relative">
+                                    <!-- 背景グリッド -->
+                                    <div class="absolute inset-0 flex flex-col justify-between">
+                                        <div class="border-t border-gray-600/30"></div>
+                                        <div class="border-t border-gray-600/30"></div>
+                                        <div class="border-t border-gray-600/30"></div>
+                                        <div class="border-t border-gray-600/30"></div>
+                                        <div class="border-t border-gray-600/30"></div>
+                                    </div>
+                                    
+                                    <!-- 商業印刷のライン（下降） -->
+                                    <svg class="absolute inset-0 w-full h-full" viewBox="0 0 300 200" preserveAspectRatio="none">
+                                        <polyline 
+                                            fill="none" 
+                                            stroke="#EF4444" 
+                                            stroke-width="3"
+                                            points="0,50 60,60 120,80 180,120 240,150 300,170"
+                                        />
+                                        <circle cx="0" cy="50" r="4" fill="#EF4444"/>
+                                        <circle cx="60" cy="60" r="4" fill="#EF4444"/>
+                                        <circle cx="120" cy="80" r="4" fill="#EF4444"/>
+                                        <circle cx="180" cy="120" r="4" fill="#EF4444"/>
+                                        <circle cx="240" cy="150" r="4" fill="#EF4444"/>
+                                        <circle cx="300" cy="170" r="4" fill="#EF4444"/>
+                                    </svg>
+                                    
+                                    <!-- 薄紙製本のライン（安定〜上昇） -->
+                                    <svg class="absolute inset-0 w-full h-full" viewBox="0 0 300 200" preserveAspectRatio="none">
+                                        <polyline 
+                                            fill="none" 
+                                            stroke="#10B981" 
+                                            stroke-width="3"
+                                            points="0,120 60,115 120,110 180,100 240,85 300,70"
+                                        />
+                                        <circle cx="0" cy="120" r="4" fill="#10B981"/>
+                                        <circle cx="60" cy="115" r="4" fill="#10B981"/>
+                                        <circle cx="120" cy="110" r="4" fill="#10B981"/>
+                                        <circle cx="180" cy="100" r="4" fill="#10B981"/>
+                                        <circle cx="240" cy="85" r="4" fill="#10B981"/>
+                                        <circle cx="300" cy="70" r="4" fill="#10B981"/>
+                                    </svg>
+                                    
+                                    <!-- 分冊統合のライン（急上昇） -->
+                                    <svg class="absolute inset-0 w-full h-full" viewBox="0 0 300 200" preserveAspectRatio="none">
+                                        <polyline 
+                                            fill="none" 
+                                            stroke="#3B82F6" 
+                                            stroke-width="3" 
+                                            stroke-dasharray="5,5"
+                                            points="120,150 180,130 240,90 300,40"
+                                        />
+                                        <circle cx="120" cy="150" r="4" fill="#3B82F6"/>
+                                        <circle cx="180" cy="130" r="4" fill="#3B82F6"/>
+                                        <circle cx="240" cy="90" r="4" fill="#3B82F6"/>
+                                        <circle cx="300" cy="40" r="4" fill="#3B82F6"/>
+                                    </svg>
+                                </div>
+                                
+                                <!-- X軸ラベル -->
+                                <div class="absolute bottom-0 left-8 right-0 flex justify-between text-xs text-gray-400 pt-2">
+                                    <span>2020</span>
+                                    <span>2021</span>
+                                    <span>2022</span>
+                                    <span>2023</span>
+                                    <span>2024</span>
+                                    <span>2025</span>
+                                </div>
+                            </div>
+                            
+                            <!-- 凡例 -->
+                            <div class="flex justify-center space-x-6 mt-4">
+                                <div class="flex items-center">
+                                    <div class="w-4 h-0.5 bg-red-500 mr-2"></div>
+                                    <span class="text-red-300 text-sm">商業印刷（推定トレンド）</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-4 h-0.5 bg-green-500 mr-2"></div>
+                                    <span class="text-green-300 text-sm">薄紙製本（推定トレンド）</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <div class="w-4 h-0.5 bg-blue-500 mr-2 border-dashed border-b-2 border-blue-500"></div>
+                                    <span class="text-blue-300 text-sm">分冊統合ニーズ（私の仮説）</span>
+                                </div>
+                            </div>
+                            
+                            <!-- 注意書き -->
+                            <div class="mt-4 p-3 rounded-lg bg-orange-500/10 border border-orange-500/30">
+                                <p class="text-orange-300 text-xs text-center">
+                                    <strong>注意：</strong> このグラフは業界トレンドの概念的な表現であり、具体的な市場調査データに基づくものではありません。<br>
+                                    実際の市場データは、印刷工業会や業界レポートをご参照ください。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal">
+                        <h4 class="text-2xl font-bold mb-4">商業印刷市場からの営業方針転換</h4>
+                        <p class="text-gray-400 mb-6">
+                            現在、チラシやパンフレットといった商業印刷の市場は、デジタル化の波を受け縮小が続いています。<br>
+                            その結果、業界は厳しい価格競争に陥り、利益を確保することが極めて困難な状況です。<br><br>
+                            一方で、官公庁の白書、企業の年報、各種規程集といった「紙で残さざるを得ない印刷物」には、安定した需要が存在します。<br>
+                            私はこの分野に営業活動を集中させたいと考えています。
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-start p-4 rounded-lg glassmorphism">
+                                <svg class="w-6 h-6 text-indigo-400 mr-4 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 17h8m0 0V9m0 8l-8-8-4 4-6-6"></path></svg>
+                                <div>
+                                    <h5 class="font-bold">高参入障壁</h5>
+                                    <p class="text-sm text-gray-400">薄紙製本の専門技術が求められるため競合が少ない「高単価市場」です。</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start p-4 rounded-lg glassmorphism">
+                                <svg class="w-6 h-6 text-indigo-400 mr-4 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                                <div>
+                                    <h5 class="font-bold">価格競争からの脱却</h5>
+                                    <p class="text-sm text-gray-400">従来の商業印刷に固執しても売上の大幅な拡大は期待できません。</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 新事業の提供価値 -->
+                <div class="max-w-5xl mx-auto">
+                    <div class="text-center mb-12">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-4 reveal">新事業「薄紙・厚物製本」の提供価値</h3>
+                        <p class="text-gray-400 reveal">単に「本を作る」のではありません。お客様の課題を解決するソリューションです。</p>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <!-- 提供価値1: コスト削減 -->
+                        <div class="p-6 rounded-2xl glassmorphism text-center reveal">
+                            <div class="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <h4 class="text-lg font-bold mb-3 text-green-400">コスト削減</h4>
+                            <p class="text-gray-400 text-sm">薄紙を使うことで冊子全体が軽くなり、お客様の<span class="text-white font-bold">郵送コストや保管スペースの大幅な削減</span>に直接貢献します。</p>
+                        </div>
+
+                        <!-- 提供価値2: 利便性の向上 -->
+                        <div class="p-6 rounded-2xl glassmorphism text-center reveal" style="transition-delay: 0.2s;">
+                            <div class="w-16 h-16 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            </div>
+                            <h4 class="text-lg font-bold mb-3 text-blue-400">利便性の向上</h4>
+                            <p class="text-gray-400 text-sm">コンパクトで軽量なため、持ち運びや配布が容易。厚い背表紙にはタイトルを印刷でき、<span class="text-white font-bold">書棚での整理や検索が格段に向上</span>します。</p>
+                        </div>
+
+                        <!-- 提供価値3: 高い専門性と耐久性 -->
+                        <div class="p-6 rounded-2xl glassmorphism text-center reveal" style="transition-delay: 0.4s;">
+                            <div class="w-16 h-16 bg-purple-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                            </div>
+                            <h4 class="text-lg font-bold mb-3 text-purple-400">高い専門性と耐久性</h4>
+                            <p class="text-gray-400 text-sm">薄くても丈夫で裏写りしにくい高品質な用紙を使用し、しっかりとした製本で仕上げるため、<span class="text-white font-bold">長期保存が必要な公式文書や研究論文に最適</span>です。</p>
+                        </div>
+                    </div>
+
+                    <!-- 新しい提供価値：分冊統合ニーズ -->
+                    <div class="mt-12 p-8 rounded-2xl glassmorphism reveal">
+                        <div class="text-center mb-6">
+                            <div class="w-16 h-16 bg-orange-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-orange-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                            </div>
+                            <h4 class="text-xl font-bold mb-3 text-orange-400">注目の市場ニーズ：分冊統合</h4>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-8 items-center">
+                            <div>
+                                <h5 class="text-lg font-bold mb-3">現在の課題</h5>
+                                <ul class="space-y-2 text-gray-400 text-sm">
+                                    <li class="flex items-start">
+                                        <svg class="w-4 h-4 text-red-400 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                                        分冊されている冊子の保管スペース負担
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="w-4 h-4 text-red-400 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                                        複数冊子の管理・検索の煩雑さ
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="w-4 h-4 text-red-400 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                                        持ち運びや配布時の不便さ
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="text-lg font-bold mb-3">私たちのソリューション</h5>
+                                <ul class="space-y-2 text-gray-400 text-sm">
+                                    <li class="flex items-start">
+                                        <svg class="w-4 h-4 text-green-400 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                        薄紙を使って分冊を<span class="text-white font-bold">1冊に統合</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="w-4 h-4 text-green-400 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                        保管スペースの<span class="text-white font-bold">大幅削減</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <svg class="w-4 h-4 text-green-400 mr-2 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                                        検索性と利便性の<span class="text-white font-bold">向上</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="mt-6 p-4 rounded-lg bg-orange-500/10 border border-orange-500/20 text-center">
+                            <p class="text-orange-400 font-bold text-sm">この分冊統合ニーズは、官公庁の白書・年報、企業の規程集・マニュアル分野で特に注目されています</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ターゲット -->
+        <section id="target" class="py-20 sm:py-32 px-4 bg-white/5">
+            <div class="container mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-sm font-bold uppercase text-indigo-400 tracking-widest reveal">TARGET</h3>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 reveal">私の営業ターゲットと具体的アプローチ（～半年）</h2>
+                    <p class="text-gray-400 mt-4 reveal">まずは実績を早期に確保するため、入札に依存しないターゲットへ具体的なメリットを提示する直接営業を実行します</p>
+                </div>
+
+                <div class="space-y-12">
+                    <!-- ターゲット①：大学・学会・研究機関 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal">
+                        <div class="grid md:grid-cols-3 gap-8 items-start">
+                            <div>
+                                <div class="p-4 bg-indigo-500/20 rounded-xl inline-block mb-4">
+                                   <svg class="w-8 h-8 text-indigo-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 14l9-5-9-5-9 5 9 5z"></path><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-5.998 12.078 12.078 0 01.665-6.479L12 14z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-5.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222 4 2.222V20M1 12v7a2 2 0 002 2h18a2 2 0 002-2v-7"></path></svg>
+                                </div>
+                                <h4 class="text-xl font-bold mb-3 text-indigo-400">ターゲット①：大学・学会・研究機関</h4>
+                                <div class="space-y-2 text-sm">
+                                    <div class="flex items-start">
+                                        <span class="text-indigo-400 font-bold mr-2">狙う印刷物：</span>
+                                        <span class="text-gray-300">紀要、論文集、シンポジウムの予稿集など</span>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <span class="text-indigo-400 font-bold mr-2">キーマン：</span>
+                                        <span class="text-gray-300">発注の決裁権を持つ教授会や学会事務局</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:col-span-2">
+                                <h5 class="text-lg font-bold mb-3">営業方法</h5>
+                                <div class="space-y-3">
+                                    <div class="p-3 rounded-lg bg-purple-500/10 border border-purple-500/20">
+                                        <div class="flex items-start">
+                                            <div class="w-6 h-6 bg-purple-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-3 mt-0.5">★</div>
+                                            <div>
+                                                <h6 class="font-bold text-sm mb-1 text-purple-400">根本顧問ネットワーク活用【最優先】</h6>
+                                                <p class="text-gray-400 text-sm">根本顧問が保有する業界関連の名刺ネットワークを活用。<br>既存の信頼関係を基盤とした<span class="text-purple-400 font-bold">紹介ベースのアプローチ</span>で<br>営業成功率を大幅に向上</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="p-3 rounded-lg bg-white/5">
+                                        <div class="flex items-start">
+                                            <div class="w-6 h-6 bg-indigo-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-3 mt-0.5">1</div>
+                                            <div>
+                                                <h6 class="font-bold text-sm mb-1">「薄紙サンプル冊子」の送付</h6>
+                                                <p class="text-gray-400 text-sm">通常の紙で作った冊子と薄紙で作った冊子の比較サンプルを制作し、<br>ターゲットとなる学会事務局や研究室に直接送付</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="p-3 rounded-lg bg-white/5">
+                                        <div class="flex items-start">
+                                            <div class="w-6 h-6 bg-indigo-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-3 mt-0.5">2</div>
+                                            <div>
+                                                <h6 class="font-bold text-sm mb-1">コスト削減の訴求</h6>
+                                                <p class="text-gray-400 text-sm">「同じご予算で、冊子がこれだけ軽く、薄くなります。<br>会員様への郵送コストも大幅に削減できます」<br>という具体的なメリットを電話やメールで力強く訴求</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mt-4 p-3 rounded-lg bg-green-500/10 border border-green-500/20">
+                                    <p class="text-green-400 text-sm font-bold">特徴：随意契約が多く、営業担当者の提案次第で即発注に結びつきやすい、最も有望なターゲット</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ターゲット②：業界団体・公益法人 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal" style="transition-delay: 0.2s;">
+                        <div class="grid md:grid-cols-3 gap-8 items-start">
+                            <div>
+                                <div class="p-4 bg-purple-500/20 rounded-xl inline-block mb-4">
+                                    <svg class="w-8 h-8 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                </div>
+                                <h4 class="text-xl font-bold mb-3 text-purple-400">ターゲット②：業界団体・公益法人</h4>
+                                <div class="space-y-2 text-sm">
+                                    <div class="flex items-start">
+                                        <span class="text-purple-400 font-bold mr-2">狙う印刷物：</span>
+                                        <span class="text-gray-300">会員名簿、規程集、技術基準書など、定期的に発行される刊行物</span>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <span class="text-purple-400 font-bold mr-2">現状：</span>
+                                        <span class="text-gray-300">長年、印刷先が固定化されているが、価格や納期に潜在的な不満を持つ担当者も少なくない</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:col-span-2">
+                                <h5 class="text-lg font-bold mb-3">営業方法</h5>
+                                <div class="space-y-3">
+                                    <div class="p-3 rounded-lg bg-white/5">
+                                        <div class="flex items-start">
+                                            <div class="w-6 h-6 bg-purple-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-3 mt-0.5">1</div>
+                                            <div>
+                                                <h6 class="font-bold text-sm mb-1">「コスト削減シミュレーション」の提示</h6>
+                                                <p class="text-gray-400 text-sm">サンプルを持参し、<br>「現在お使いの名簿や規程集を、当社の薄紙製本に切り替えた場合、<br>郵送費と保管スペースがどれだけ削減できるか」<br>という概算シミュレーションを具体的に提示</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="p-3 rounded-lg bg-white/5">
+                                        <div class="flex items-start">
+                                            <div class="w-6 h-6 bg-purple-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-3 mt-0.5">2</div>
+                                            <div>
+                                                <h6 class="font-bold text-sm mb-1">「お試し発注」の提案</h6>
+                                                <p class="text-gray-400 text-sm">実績がない段階では、<br>「まずは試験的に、この小冊子だけでもお任せいただけませんか？」と提案し、<br>品質と対応力を実感してもらうことで、次回の大型案件につなげる</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ターゲット③：民間企業 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal" style="transition-delay: 0.4s;">
+                        <div class="grid md:grid-cols-3 gap-8 items-start">
+                            <div>
+                                <div class="p-4 bg-pink-500/20 rounded-xl inline-block mb-4">
+                                    <svg class="w-8 h-8 text-pink-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <h4 class="text-xl font-bold mb-3 text-pink-400">ターゲット③：民間企業（金融・保険・大手企業）</h4>
+                                <div class="space-y-2 text-sm">
+                                    <div class="flex items-start">
+                                        <span class="text-pink-400 font-bold mr-2">狙う印刷物：</span>
+                                        <span class="text-gray-300">保険約款、金融約款、社内規程集、大規模な製品マニュアルなど</span>
+                                    </div>
+                                    <div class="flex items-start">
+                                        <span class="text-pink-400 font-bold mr-2">特徴：</span>
+                                        <span class="text-gray-300">すでに外注で印刷している場合が多く、コストや納期に対する意識が非常に高い市場</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="md:col-span-2">
+                                <h5 class="text-lg font-bold mb-3">営業方法</h5>
+                                <div class="space-y-3">
+                                    <div class="p-3 rounded-lg bg-white/5">
+                                        <div class="flex items-start">
+                                            <div class="w-6 h-6 bg-pink-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-3 mt-0.5">1</div>
+                                            <div>
+                                                <h6 class="font-bold text-sm mb-1">「納期短縮＋価格優位性」の集中アピール</h6>
+                                                <p class="text-gray-400 text-sm">「都内であれば当日校正、翌日納品も可能です」<br>「現在の印刷コストから15%削減します」<br>といった、明確で強力なメッセージを前面に押し出す</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="p-3 rounded-lg bg-white/5">
+                                        <div class="flex items-start">
+                                            <div class="w-6 h-6 bg-pink-500 rounded-full flex items-center justify-center text-white text-xs font-bold mr-3 mt-0.5">2</div>
+                                            <div>
+                                                <h6 class="font-bold text-sm mb-1">競合からの切り替え提案</h6>
+                                                <p class="text-gray-400 text-sm">すでに薄紙印刷を利用している企業をリストアップし、価格比較を軸にアプローチをかけ、乗り換えを狙う</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 中期戦略：事業拡大への道筋 -->
+        <section class="py-20 sm:py-32 px-4 bg-gradient-to-br from-blue-900/20 to-indigo-900/20">
+            <div class="container mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-sm font-bold uppercase text-blue-400 tracking-widest reveal">MID-TERM PLAN</h3>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 reveal">私の中期営業計画（半年～1年）</h2>
+                    <p class="text-gray-400 mt-4 reveal">短期アプローチで実績を積み上げながら、より安定した大型案件の獲得を目指します</p>
+                </div>
+
+                <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+                    <!-- 官公庁・自治体案件 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-blue-500/20 rounded-xl flex items-center justify-center mr-4">
+                                <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                            </div>
+                            <h4 class="text-xl font-bold text-blue-400">官公庁・自治体案件（入札）</h4>
+                        </div>
+                        <p class="text-gray-400 mb-4">
+                            短期営業と並行して、東京都や各区市町村の入札資格を早期に取得します。<br>
+                            まずは小規模な案件で着実に実績を作り、翌年度以降に白書や年次報告書といった大型案件の獲得を狙います。
+                        </p>
+                        <div class="space-y-2">
+                            <div class="flex items-center text-sm">
+                                <div class="w-2 h-2 bg-blue-400 rounded-full mr-2"></div>
+                                <span class="text-gray-300">東京都・区市町村の入札資格取得</span>
+                            </div>
+                            <div class="flex items-center text-sm">
+                                <div class="w-2 h-2 bg-blue-400 rounded-full mr-2"></div>
+                                <span class="text-gray-300">小規模案件での実績構築</span>
+                            </div>
+                            <div class="flex items-center text-sm">
+                                <div class="w-2 h-2 bg-blue-400 rounded-full mr-2"></div>
+                                <span class="text-gray-300">白書・年次報告書などの大型案件への展開</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 独立行政法人・財団法人 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal" style="transition-delay: 0.2s;">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mr-4">
+                                <svg class="w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                            </div>
+                            <h4 class="text-xl font-bold text-purple-400">独立行政法人・財団法人</h4>
+                        </div>
+                        <p class="text-gray-400 mb-4">
+                            これらの団体は官公庁の予算で動いていることが多く、随意契約の枠も存在します。大学や研究機関と同じルートでアプローチすることで、比較的スムーズに食い込むことが可能です。
+                        </p>
+                        <div class="space-y-2">
+                            <div class="flex items-center text-sm">
+                                <div class="w-2 h-2 bg-purple-400 rounded-full mr-2"></div>
+                                <span class="text-gray-300">官公庁予算による安定した発注</span>
+                            </div>
+                            <div class="flex items-center text-sm">
+                                <div class="w-2 h-2 bg-purple-400 rounded-full mr-2"></div>
+                                <span class="text-gray-300">随意契約の可能性</span>
+                            </div>
+                            <div class="flex items-center text-sm">
+                                <div class="w-2 h-2 bg-purple-400 rounded-full mr-2"></div>
+                                <span class="text-gray-300">研究機関ルートからのスムーズな参入</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 我々の強み -->
+        <section id="strengths" class="py-20 sm:py-32 px-4">
+            <div class="container mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-sm font-bold uppercase text-indigo-400 tracking-widest reveal">OUR ADVANTAGES</h3>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 reveal">私が活用できる<span class="gradient-text">3つの差別化要素</span></h2>
+                    <p class="text-gray-400 mt-4 reveal">この市場で営業を成功させるために活用できる強みは、以下の3つです</p>
+                </div>
+                <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8 text-center">
+                    <!-- 強み 1: 特殊技術 -->
+                    <div class="reveal">
+                        <div class="text-5xl font-black gradient-text mb-4">
+                            <svg class="w-12 h-12 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3">薄紙製本の特殊技術</h4>
+                        <p class="text-gray-400 text-sm mb-4">薄紙を用いた厚物製本は対応可能な業者が限られているため、<br><span class="font-bold text-white">価格競争を避けて技術力で差別化</span>できます。<br>入札案件以外では特殊性を前面に押し出した営業が効果的です。</p>
+                        <div class="p-3 rounded-lg bg-green-500/10 border border-green-500/20">
+                            <p class="text-green-400 text-xs font-bold">高い参入障壁による競争優位性</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 強み 2: 納期 -->
+                    <div class="reveal" style="transition-delay: 0.2s;">
+                        <div class="text-5xl font-black gradient-text mb-4">24h</div>
+                        <h4 class="text-xl font-bold mb-3">驚異的な納期対応</h4>
+                        <p class="text-gray-400 text-sm mb-4">東京に拠点を置く機動力を最大限に活かし、<br><span class="font-bold text-white">「都内なら当日校正・翌日納品も可能」</span>といった、<br>他社には真似のできないスピード対応を提案できます。</p>
+                        <div class="p-3 rounded-lg bg-blue-500/10 border border-blue-500/20">
+                            <p class="text-blue-400 text-xs font-bold">東京拠点ならではの機動力</p>
+                        </div>
+                    </div>
+                    
+                    <!-- 強み 3: DTP活用による効率性 -->
+                    <div class="reveal" style="transition-delay: 0.4s;">
+                        <div class="text-5xl font-black gradient-text mb-4">
+                            <svg class="w-12 h-12 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3">DTP活用による効率性</h4>
+                        <p class="text-gray-400 text-sm mb-4">本町印刷様のDTP部門を活用し、<br><span class="font-bold text-white">イラストや写真なしのシンプルレイアウト</span>で工数を削減。<br>デザイン費用を抑えつつ高単価での提供が可能です。</p>
+                        <div class="p-3 rounded-lg bg-purple-500/10 border border-purple-500/20">
+                            <p class="text-purple-400 text-xs font-bold">工数削減×高単価の両立</p>
+                        </div>
+                    </div>
+
+                    <!-- 新しい強み: 提案力 -->
+                    <div class="mt-8 col-span-full">
+                        <div class="p-8 rounded-2xl glassmorphism text-center reveal">
+                            <div class="w-16 h-16 bg-indigo-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-8 h-8 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                            </div>
+                            <h4 class="text-xl font-bold mb-3">課題解決型の提案力</h4>
+                            <p class="text-gray-400 mb-4">単なる印刷受注に留まりません。<br>「郵送費が年間いくら削減できるか」といった<span class="font-bold text-white">コスト削減シミュレーション</span>や、<br>「分冊統合による管理効率化」といった具体的なメリットを提示する提案型営業を展開します。</p>
+                            <div class="grid md:grid-cols-2 gap-4 mt-4">
+                                <div class="p-3 rounded-lg bg-indigo-500/10 border border-indigo-500/20">
+                                    <p class="text-indigo-400 text-xs font-bold">コスト削減提案</p>
+                                </div>
+                                <div class="p-3 rounded-lg bg-indigo-500/10 border border-indigo-500/20">
+                                    <p class="text-indigo-400 text-xs font-bold">分冊統合ソリューション</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 実行計画 -->
+        <section id="plan" class="py-20 sm:py-32 px-4 bg-white/5">
+            <div class="container mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-sm font-bold uppercase text-indigo-400 tracking-widest reveal">ACTION PLAN</h3>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 reveal">私のアクションプラン（初年度）</h2>
+                    <div class="mt-6 p-4 rounded-lg glassmorphism inline-block reveal">
+                        <p class="text-yellow-400 font-bold">私の目標：月1件 / 100～300万円規模の案件獲得</p>
+                    </div>
+                </div>
+
+                <div class="max-w-6xl mx-auto space-y-8">
+                    <!-- 1ヶ月目 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal">
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-indigo-600 rounded-full border-4 border-gray-800 flex items-center justify-center mr-6 flex-shrink-0">
+                                <span class="text-white font-bold text-lg">1</span>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-2xl font-bold mb-2 text-indigo-400">9月：基盤構築開始</h4>
+                                <div class="grid md:grid-cols-3 gap-6">
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">協力会社連携</h5>
+                                        <p class="text-gray-400 text-sm">協力会社「本町印刷」との連携体制（SLA）を最終確認する</p>
+                                    </div>
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">営業ツール制作</h5>
+                                        <p class="text-gray-400 text-sm">営業ツールとして「通常紙版と薄紙版の比較サンプル冊子」を制作する</p>
+                                    </div>
+                                    <div class="p-4 rounded-lg bg-purple-500/10 border border-purple-500/20">
+                                        <h5 class="font-bold text-sm mb-2 text-purple-400">根本顧問ネットワーク整理</h5>
+                                        <p class="text-gray-400 text-sm">根本顧問の名刺から関連業界の連絡先をリストアップし、<br>アプローチ優先順位を設定</p>
+                                    </div>
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">提案フォーマット</h5>
+                                        <p class="text-gray-400 text-sm">提案書のひな形、コスト削減シミュレーションのフォーマットを準備する</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2～3ヶ月目 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal" style="transition-delay: 0.2s;">
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-purple-600 rounded-full border-4 border-gray-800 flex items-center justify-center mr-6 flex-shrink-0">
+                                <span class="text-white font-bold text-lg">2-3</span>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-2xl font-bold mb-2 text-purple-400">10～11月：初期営業展開</h4>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">根本顧問ネットワーク活用</h5>
+                                        <p class="text-gray-400 text-sm">根本顧問が保有する業界関連の名刺ネットワークを活用。<br>既存の信頼関係を基盤とした<span class="text-purple-400 font-bold">即効性の高い営業アプローチ</span>を展開する</p>
+                                    </div>
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">リスト営業開始</h5>
+                                        <p class="text-gray-400 text-sm">ターゲットとなる東京の主要な学会・団体リストを作成し、<br>「郵送費削減」「軽量化」を切り口とした提案営業<br>（電話・メール・サンプル送付）を開始する</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4～6ヶ月目 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal" style="transition-delay: 0.4s;">
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-green-600 rounded-full border-4 border-gray-800 flex items-center justify-center mr-6 flex-shrink-0">
+                                <span class="text-white font-bold text-lg">4-6</span>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-2xl font-bold mb-2 text-green-400">12～2月：実績創出</h4>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">必達目標：初案件獲得</h5>
+                                        <p class="text-gray-400 text-sm">本格的な直販営業を展開し、<span class="text-green-400 font-bold">2026年2月までに必ず1件目の実績を作ることを最優先目標</span>とする</p>
+                                    </div>
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">入札資格申請</h5>
+                                        <p class="text-gray-400 text-sm">並行して、東京都の入札資格取得に向けた申請手続きを開始する</p>
+                                    </div>
+                                </div>
+                                <div class="mt-4 p-3 rounded-lg bg-yellow-500/10 border border-yellow-500/20">
+                                    <p class="text-yellow-400 text-sm font-bold">⚠️ 重要：この期間での初案件獲得が事業成功の分岐点</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 7～12ヶ月目 -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal" style="transition-delay: 0.6s;">
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-orange-600 rounded-full border-4 border-gray-800 flex items-center justify-center mr-6 flex-shrink-0">
+                                <span class="text-white font-bold text-lg">7-12</span>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-2xl font-bold mb-2 text-orange-400">3～8月：事業展開</h4>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">成功事例の横展開</h5>
+                                        <p class="text-gray-400 text-sm">獲得した初案件を「成功事例」として営業資料に掲載し、横展開を図る</p>
+                                    </div>
+                                    <div class="p-4 rounded-lg bg-white/5">
+                                        <h5 class="font-bold text-sm mb-2">KPI評価・戦略見直し</h5>
+                                        <p class="text-gray-400 text-sm">短期KPIの達成状況を確認し、必要であれば営業対象やアプローチ方法を再検討する</p>
+                                    </div>
+                                </div>
+                                <div class="mt-4 p-3 rounded-lg bg-orange-500/10 border border-orange-500/20">
+                                    <p class="text-orange-400 text-sm font-bold">目標：年間売上3,000万円規模への成長基盤確立</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KPIと判断基準 -->
+        <section class="py-20 sm:py-32 px-4 bg-gradient-to-br from-red-900/20 to-orange-900/20">
+            <div class="container mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-sm font-bold uppercase text-red-400 tracking-widest reveal">MY KPI & CRITERIA</h3>
+                    <h2 class="text-3xl md:text-5xl font-black mt-2 reveal">私のKPI（目標）と判断基準</h2>
+                    <p class="text-gray-400 mt-4 reveal">営業活動の進捗を客観的に評価し、迅速な方針調整を行うために、以下のKPIを設定します</p>
+                </div>
+
+                <div class="max-w-6xl mx-auto space-y-8">
+                    <!-- 短期KPI -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal">
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mr-6 flex-shrink-0">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-2xl font-bold mb-4 text-green-400">短期KPI（6ヶ月以内）</h4>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="p-6 rounded-lg bg-white/5 border border-green-500/20">
+                                        <div class="flex items-center mb-3">
+                                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white text-sm font-bold mr-3">1</div>
+                                            <h5 class="text-lg font-bold text-green-400">案件数</h5>
+                                        </div>
+                                        <p class="text-2xl font-bold text-white mb-2">最低1件</p>
+                                        <p class="text-gray-400 text-sm">大型案件（100万円以上）を獲得する</p>
+                                    </div>
+                                    <div class="p-6 rounded-lg bg-white/5 border border-green-500/20">
+                                        <div class="flex items-center mb-3">
+                                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white text-sm font-bold mr-3">2</div>
+                                            <h5 class="text-lg font-bold text-green-400">見積提出数</h5>
+                                        </div>
+                                        <p class="text-2xl font-bold text-white mb-2">毎月5件以上</p>
+                                        <p class="text-gray-400 text-sm">を目標とする</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 中期KPI -->
+                    <div class="p-8 rounded-2xl glassmorphism reveal" style="transition-delay: 0.2s;">
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mr-6 flex-shrink-0">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-2xl font-bold mb-4 text-blue-400">中期KPI（12ヶ月以内）</h4>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div class="p-6 rounded-lg bg-white/5 border border-blue-500/20">
+                                        <div class="flex items-center mb-3">
+                                            <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white text-sm font-bold mr-3">1</div>
+                                            <h5 class="text-lg font-bold text-blue-400">官公庁案件</h5>
+                                        </div>
+                                        <p class="text-2xl font-bold text-white mb-2">1件以上</p>
+                                        <p class="text-gray-400 text-sm">入札に参加する</p>
+                                    </div>
+                                    <div class="p-6 rounded-lg bg-white/5 border border-blue-500/20">
+                                        <div class="flex items-center mb-3">
+                                            <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-white text-sm font-bold mr-3">2</div>
+                                            <h5 class="text-lg font-bold text-blue-400">年間売上</h5>
+                                        </div>
+                                        <p class="text-2xl font-bold text-white mb-2">3,000万円規模</p>
+                                        <p class="text-gray-400 text-sm">への成長を目指す</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- やめ基準 -->
+                    <div class="p-8 rounded-2xl glassmorphism border border-red-500/30 reveal" style="transition-delay: 0.4s;">
+                        <div class="flex items-start">
+                            <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mr-6 flex-shrink-0">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="text-2xl font-bold mb-4 text-red-400">やめ基準（撤退・方針転換の判断）</h4>
+                                <div class="p-6 rounded-lg bg-red-500/10 border border-red-500/30">
+                                    <div class="flex items-start">
+                                        <svg class="w-6 h-6 text-red-400 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                        <div>
+                                            <p class="text-white font-bold mb-2">半年で大型案件の獲得がゼロの場合</p>
+                                            <p class="text-gray-400 text-sm">営業対象やアプローチ方法を根本的に見直す</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 営業成果予測グラフ -->
+                <div class="mt-16 max-w-5xl mx-auto">
+                    <div class="p-8 rounded-2xl glassmorphism reveal">
+                        <h4 class="text-2xl font-bold text-center mb-8 gradient-text">私の営業成果予測</h4>
+                        
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <!-- 案件獲得予測 -->
+                            <div class="p-6 rounded-xl bg-gray-800/30">
+                                <h5 class="text-lg font-bold text-center mb-4 text-indigo-400">月別案件獲得予測</h5>
+                                <div class="relative h-48">
+                                    <!-- 棒グラフ -->
+                                    <div class="absolute bottom-0 left-0 right-0 flex items-end justify-between space-x-2 h-40">
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-8 bg-gray-600 rounded-t" style="height: 20px;"></div>
+                                            <span class="text-xs text-gray-400 mt-1">9-11月</span>
+                                        </div>
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-8 bg-yellow-500 rounded-t" style="height: 40px;"></div>
+                                            <span class="text-xs text-gray-400 mt-1">12-2月</span>
+                                        </div>
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-8 bg-green-500 rounded-t" style="height: 80px;"></div>
+                                            <span class="text-xs text-gray-400 mt-1">3-5月</span>
+                                        </div>
+                                        <div class="flex flex-col items-center">
+                                            <div class="w-8 bg-blue-500 rounded-t" style="height: 120px;"></div>
+                                            <span class="text-xs text-gray-400 mt-1">6-8月</span>
+                                        </div>
+                                    </div>
+                                    <!-- Y軸ラベル -->
+                                    <div class="absolute left-0 top-0 h-40 flex flex-col justify-between text-xs text-gray-400">
+                                        <span>4件</span>
+                                        <span>3件</span>
+                                        <span>2件</span>
+                                        <span>1件</span>
+                                        <span>0件</span>
+                                    </div>
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <div class="inline-flex items-center bg-green-500/20 border border-green-500/30 rounded-full px-3 py-1">
+                                        <span class="text-green-400 text-sm font-bold">年間目標：10件</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 売上予測 -->
+                            <div class="p-6 rounded-xl bg-gray-800/30">
+                                <h5 class="text-lg font-bold text-center mb-4 text-purple-400">累積売上予測</h5>
+                                <div class="relative h-48">
+                                    <svg class="absolute inset-0 w-full h-full" viewBox="0 0 200 150" preserveAspectRatio="none">
+                                        <!-- エリアグラフ -->
+                                        <defs>
+                                            <linearGradient id="salesGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:0.3"/>
+                                                <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:0.1"/>
+                                            </linearGradient>
+                                        </defs>
+                                        <polygon 
+                                            fill="url(#salesGradient)" 
+                                            points="0,150 0,130 50,120 100,90 150,60 200,30 200,150"
+                                        />
+                                        <polyline 
+                                            fill="none" 
+                                            stroke="#8B5CF6" 
+                                            stroke-width="3"
+                                            points="0,130 50,120 100,90 150,60 200,30"
+                                        />
+                                        <circle cx="0" cy="130" r="3" fill="#8B5CF6"/>
+                                        <circle cx="50" cy="120" r="3" fill="#8B5CF6"/>
+                                        <circle cx="100" cy="90" r="3" fill="#8B5CF6"/>
+                                        <circle cx="150" cy="60" r="3" fill="#8B5CF6"/>
+                                        <circle cx="200" cy="30" r="3" fill="#8B5CF6"/>
+                                    </svg>
+                                    <!-- Y軸ラベル -->
+                                    <div class="absolute left-0 top-0 h-full flex flex-col justify-between text-xs text-gray-400 pr-2">
+                                        <span>3000万</span>
+                                        <span>2250万</span>
+                                        <span>1500万</span>
+                                        <span>750万</span>
+                                        <span>0</span>
+                                    </div>
+                                    <!-- X軸ラベル -->
+                                    <div class="absolute bottom-0 left-8 right-0 flex justify-between text-xs text-gray-400">
+                                        <span>11月</span>
+                                        <span>2月</span>
+                                        <span>5月</span>
+                                        <span>8月</span>
+                                    </div>
+                                </div>
+                                <div class="mt-4 text-center">
+                                    <div class="inline-flex items-center bg-purple-500/20 border border-purple-500/30 rounded-full px-3 py-1">
+                                        <span class="text-purple-400 text-sm font-bold">年間目標：3,000万円</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- マイルストーン -->
+                        <div class="mt-8 p-6 rounded-xl bg-gradient-to-r from-yellow-500/10 to-orange-500/10 border border-yellow-500/30">
+                            <div class="text-center">
+                                <h5 class="text-yellow-400 font-bold mb-4">重要マイルストーン</h5>
+                                <div class="grid md:grid-cols-3 gap-4 text-sm">
+                                    <div class="flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-yellow-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                                        <span class="text-gray-300">2026年2月：初案件獲得</span>
+                                    </div>
+                                    <div class="flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-yellow-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                                        <span class="text-gray-300">2026年5月：1,500万円達成</span>
+                                    </div>
+                                    <div class="flex items-center justify-center">
+                                        <svg class="w-5 h-5 text-yellow-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                                        <span class="text-gray-300">2026年8月：3,000万円達成</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 結論 -->
+                <div class="mt-16 text-center">
+                    <div class="max-w-4xl mx-auto p-8 rounded-2xl glassmorphism reveal">
+                        <h4 class="text-2xl font-bold mb-4 gradient-text">結論</h4>
+                        <p class="text-gray-300 text-lg leading-relaxed mb-4">
+                            商業印刷市場の縮小は避けられない現実です。<br>
+                            私は中町印刷の新たな成長のために、薄紙製本という「残すための印刷物」市場に<br>営業活動を集中させることを提案いたします。<br>
+                        </p>
+                        <p class="text-gray-300 text-lg leading-relaxed mb-4">
+                            短期では「大学・団体・民間企業」への直販営業で確実に実績を作り、<br>
+                            中期では官公庁入札への参加も視野に入れた営業展開を計画しています。
+                        </p>
+                        <p class="text-yellow-400 font-bold text-xl">
+                            成功の鍵は、いかに早く「初案件」を獲得できるかに尽きます。
+                        </p>
+                        <p class="text-gray-300 text-lg leading-relaxed mt-4">
+                            価格・納期・提案力という3つの武器を活用し、足で稼ぐ直販営業を徹底的に実行いたします。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 引用文献 -->
+    <section class="py-16 px-4 bg-gray-900/50">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-12">
+                <h3 class="text-sm font-bold uppercase text-gray-400 tracking-widest reveal">REFERENCES</h3>
+                <h2 class="text-2xl md:text-3xl font-bold mt-2 reveal">引用文献</h2>
+                <p class="text-gray-400 mt-2 reveal">本戦略の根拠となる資料・情報源</p>
+            </div>
+
+            <div class="space-y-3 text-sm">
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[1]</span> AIが予測する印刷業界 業界｜2030年市場規模推移と主要企業ランキング. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://service.xenobrain.jp/forecastresults/market-size/printing" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://service.xenobrain.jp/forecastresults/market-size/printing</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[2]</span> 印刷業界の現状とM&A動向：市場縮小と再編の進展. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://ma-shoukei.com/colmun/pkkJXt8l" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://ma-shoukei.com/colmun/pkkJXt8l</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[3]</span> 印刷業界の最新の動向とは？ 市場や課題、今後の展望を取り組み事例も含めて解説 | Tech & Device TV - HP. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://jp.ext.hp.com/techdevice/printing/40indg_sc02/" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://jp.ext.hp.com/techdevice/printing/40indg_sc02/</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[4]</span> 印刷業界の現状と展望は？直面する課題や打開に向けた取り組みを紹介 - Frontier Eyes Online. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://frontier-eyes.online/printing-industry/" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://frontier-eyes.online/printing-industry/</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[5]</span> 印刷会社の収益源と経営スタンス - JAGAT. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://www.jagat.or.jp/past_archives/content/view/5290.html" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://www.jagat.or.jp/past_archives/content/view/5290.html</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[6]</span> 業界レポート 印刷・同関連業 2021.02. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://www.riskmonster.co.jp/study/report/pdf/industryreport2021_02_02.pdf" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://www.riskmonster.co.jp/study/report/pdf/industryreport2021_02_02.pdf</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[7]</span> 論文を印刷会社で製本印刷する方法 - 冊子製本キング. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://www.i-booklet.com/column/print_thesis" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://www.i-booklet.com/column/print_thesis</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[8]</span> 薄い紙のメリット | イシダ印刷. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://www.lowcost-print.com/column/薄い紙のメリット/" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://www.lowcost-print.com/column/薄い紙のメリット/</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[9]</span> 論文印刷を失敗しないためのポイント - レスキュープリント110番. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://www.print-110.com/contents/2025/04/11/論文印刷を失敗しないためのポイント/" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://www.print-110.com/contents/2025/04/11/論文印刷を失敗しないためのポイント/</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[10]</span> くるみ製本｜オンデマンド印刷・製本ならガップリ！ <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://www.gappri.jp/kurumi/" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://www.gappri.jp/kurumi/</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[11]</span> 実績紹介| 上製本、薄紙印刷なら三省堂印刷にお任せください. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="https://www.sanseido-prtg.co.jp/achieve/" class="text-blue-400 hover:text-blue-300 text-xs break-all">https://www.sanseido-prtg.co.jp/achieve/</a>
+                    </p>
+                </div>
+
+                <div class="p-4 rounded-lg bg-white/5 reveal">
+                    <p class="text-gray-300">
+                        <span class="text-indigo-400 font-bold">[12]</span> 日本文書の論文製本（ソフトカバー）の特徴. <span class="text-gray-400">8月 18, 2025にアクセス</span>
+                        <br><a href="http://www.nihonbunsho.co.jp/thesis/product_soft.html" class="text-blue-400 hover:text-blue-300 text-xs break-all">http://www.nihonbunsho.co.jp/thesis/product_soft.html</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="py-12 px-4 text-center text-gray-500">
+        <p>&copy; 2025 Nakamachi Printing Co., Ltd. All Rights Reserved.</p>
+        <p class="text-sm mt-2">このページは事業戦略を視覚化したものです。</p>
+    </footer>
+
+    <!-- パーティクルアニメーション用ライブラリ -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // パーティクルアニメーションの初期化
+            particlesJS('particles-js', {
+                "particles": {
+                    "number": { "value": 60, "density": { "enable": true, "value_area": 800 } },
+                    "color": { "value": "#4f46e5" },
+                    "shape": { "type": "circle", "stroke": { "width": 0, "color": "#000000" }, "polygon": { "nb_sides": 5 }, "image": { "src": "img/github.svg", "width": 100, "height": 100 } },
+                    "opacity": { "value": 0.5, "random": true, "anim": { "enable": false, "speed": 1, "opacity_min": 0.1, "sync": false } },
+                    "size": { "value": 3, "random": true, "anim": { "enable": false, "speed": 40, "size_min": 0.1, "sync": false } },
+                    "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.1, "width": 1 },
+                    "move": { "enable": true, "speed": 1, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": false, "attract": { "enable": false, "rotateX": 600, "rotateY": 1200 } }
+                },
+                "interactivity": {
+                    "detect_on": "canvas",
+                    "events": { "onhover": { "enable": true, "mode": "grab" }, "onclick": { "enable": true, "mode": "push" }, "resize": true },
+                    "modes": { "grab": { "distance": 140, "line_linked": { "opacity": 0.3 } }, "bubble": { "distance": 400, "size": 40, "duration": 2, "opacity": 8, "speed": 3 }, "repulse": { "distance": 200, "duration": 0.4 }, "push": { "particles_nb": 4 }, "remove": { "particles_nb": 2 } }
+                },
+                "retina_detect": true
+            });
+
+            // スクロールアニメーション
+            const revealElements = document.querySelectorAll('.reveal');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            revealElements.forEach(el => {
+                observer.observe(el);
+            });
+            
+            // ナビゲーションバーの背景色変更
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('glassmorphism');
+                } else {
+                    header.classList.remove('glassmorphism');
+                }
+            });
+
+            // 数字のカウンターアニメーション
+            const counters = document.querySelectorAll('.counter');
+            const speed = 200; // アニメーション速度
+
+            const animateCounter = (counter) => {
+                const target = +counter.getAttribute('data-target');
+                const updateCount = () => {
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 1);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            };
+            
+            const counterObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounter(entry.target);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            counters.forEach(counter => {
+                counterObserver.observe(counter);
+            });
+        });
+    </script>
+</body>
+</html>
